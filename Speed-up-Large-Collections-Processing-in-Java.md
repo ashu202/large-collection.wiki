@@ -51,3 +51,22 @@ Additional development efficiencies arose because the JCF provided structures th
 
 The JCF has a defined hierarchy of interfaces. java.util.collection extends the superinterface Iterable. Within Collection there are [numerous descendant interfaces and classes](https://www.scientecheasy.com/2020/09/collection-hierarchy-in-java.html/), as shown below:
 
+![Java collection hierarchy](https://user-images.githubusercontent.com/6400110/187201448-5d889ca7-dd91-4f14-9b28-fa4d3c85ac6c.jpeg)
+
+
+As noted previously, Sets are unordered groups of unique objects. Lists, on the other hand, are ordered collections that may contain duplicates. While you can add elements at any point in a list, the remainder of the order is maintained.
+
+Queues are collections where elements are added at one end and removed from the other end, i.e., it is a first-in, first-out (FIFO) interface. Deques (double-ended queues) allow for the addition or removal of elements from either end.
+
+**Methods for working with Java collections**
+Each interface in the JCF, including java.util.collection, has specific methods available for accessing and manipulating individual elements of the collection. Among the more common methods used in collections are:
+
+* size (): returns the number of elements in a collection
+* add (Collection element) / remove (Collection object): as suggested, these methods alter the contents of a collection; note that in the event a collection has duplicates, remove only affects a single instance of the element.
+* equals (Collection object): compares an object for equivalence with a collection
+* clear (): removes every element from a collection
+* Each subinterface may have additional methods as well. For example, although the Set interface includes only the methods from the Collection interface, the List interface has many additional methods based on accessing specific list elements, including:
+
+* get (int index): returns the list element from the specified index location
+* set (int index, element): sets the contents of the list element at the specified index location
+* remove (int,index): removes the element at the specified index location
